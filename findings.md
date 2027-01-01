@@ -5,6 +5,7 @@
 ## F-01. Неподдерживаемые команды молча игнорируются
 
 **Severity:** Major
+**Issue:** https://github.com/vlachoudis/bCNC/issues/2069
 
 ### Воспроизведение (1): G41/G42
 
@@ -60,6 +61,7 @@ def previewLine(self, line, scope):
 ## F-02. Кириллица в комментариях — «кракозябры»
 
 **Severity:** Minor
+**Issue:** https://github.com/vlachoudis/bCNC/issues/2070
 
 ### Воспроизведение
 
